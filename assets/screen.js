@@ -488,9 +488,10 @@
           <div class="qr">${AC.qrSvg(joinUrl())}</div>
           <div class="t">
             <b>امسح وادخل</b>
-            <span>أو افتح ${B(shortUrl())} واكتب الرمز</span>
+            <span>صوّر الباركود بكاميرا جوالك</span>
             <div class="code"><small>رمز الغرفة</small>${room}</div>
           </div>
+          <div class="url"><span>أو افتح الرابط واكتب الرمز</span><bdi dir="ltr">${esc(shortUrl())}</bdi></div>
         </div>
         <div class="who"><div class="h"><h3>في التحدي</h3><span class="cnt" id="cnt">0</span></div><div class="names" id="names"></div><div class="deps-mini" id="depsmini"></div></div>
       </aside>

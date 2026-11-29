@@ -86,7 +86,10 @@ button{font:inherit;color:inherit;cursor:pointer}
 .go .hint kbd{font-family:var(--display);font-size:24px;border:2px solid var(--line);border-radius:10px;padding:2px 12px 4px;color:var(--sub)}
 
 .side{display:flex;flex-direction:column;gap:24px;min-height:0}
-.join{background:#fff;color:var(--deep);border-radius:40px;padding:30px 34px 28px;display:flex;gap:30px;align-items:center}
+.join{background:#fff;color:var(--deep);border-radius:40px;padding:30px 34px 24px;display:flex;flex-wrap:wrap;gap:22px 30px;align-items:center}
+.join .url{flex-basis:100%;display:flex;flex-direction:column;gap:2px;padding-top:14px;border-top:2px solid #EFE7FA;text-align:center}
+.join .url span{font-size:19px;line-height:1.5;color:#5A4B72}
+.join .url bdi{font-family:var(--body);font-weight:700;font-size:21px;line-height:1.5;color:var(--ink);white-space:nowrap}
 .join .qr{width:240px;height:240px;flex:none;border-radius:18px;overflow:hidden}
 .join .qr svg{width:100%;height:100%;display:block}
 .join .t{display:flex;flex-direction:column;gap:6px;min-width:0}
