@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تحدي أهداف</title>
+<meta name="description" content="لعبة الفريق في أهداف: الأسئلة على الشاشة والكل يجاوب من جواله">
+<meta property="og:title" content="تحدي أهداف">
+<meta property="og:description" content="لعبة الفريق: امسح الباركود وجاوب أسرع من زملائك">
+<meta name="theme-color" content="#0B0320">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/saudi-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/thmanyah-medium.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/screen.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="bg" aria-hidden="true"></canvas>
+  <header class="top" id="top"></header>
+  <main class="view" id="view"></main>
+  <div class="ctrl" id="ctrl"></div>
+  <div class="sheet" id="sheet" hidden></div>
+  <div class="toast" id="toast" hidden></div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/peerjs/1.5.4/peerjs.min.js"></script>
+<script src="assets/qrcode.min.js"></script>
+<script src="assets/common.js"></script>
+<script src="assets/questions.js"></script>
+<script src="assets/screen.js"></script>
+</body>
+</html>
